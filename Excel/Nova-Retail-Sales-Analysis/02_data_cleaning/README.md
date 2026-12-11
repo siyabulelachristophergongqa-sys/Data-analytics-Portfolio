@@ -19,7 +19,7 @@ Prepare the dataset for accurate and reliable business analysis.
 - [x] Product Master cleaning
 - [x] Employee Master cleaning
 - [x] Customer Master cleaning
-- [ ] Transaction data cleaning
+- [x] Transaction data cleaning
 - [ ] Relational integrity validation
 - [ ] Final data quality review
 
